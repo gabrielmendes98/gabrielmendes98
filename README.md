@@ -11,8 +11,6 @@ I build products end to end, from the interface to the infrastructure that runs 
 
 **[Commit Bird](https://github.com/gabrielmendes98/commit-bird)** · Rust, TypeScript, Python<br>A native desktop app for macOS and Windows that transcribes meetings live, answers questions about them with AI, and turns decisions into tickets and coding sessions. I built the first MVP and now develop it with another engineer.
 
-**[DeskAI](https://github.com/desk-ai-bizness/DeskAI)** · Python, React, AWS CDK<br>A documentation assistant for Brazilian physicians. It transcribes consultations in real time and drafts records for the doctor to review. As part of the team, I've worked on the baseline AWS infrastructure and the frontend.
-
 ## Selected work
 
 | Project | What it explores |

@@ -19,8 +19,9 @@ I build products end to end, from the interface to the infrastructure that runs 
 | **[Skymfe](https://github.com/skymfe)** | A micro-frontend platform on single-spa, with a root orchestrator, a shared core library and framework adapters |
 | **[Clean Architecture in React](https://github.com/gabrielmendes98/clean-arch-react)** | Ports and adapters applied to the frontend, with each layer and design pattern documented |
 | **[Worker Threads Benchmark](https://github.com/gabrielmendes98/nodejs-worker-threads-benchmark)** | When multithreading pays off in Node.js: **3.6× faster at 100 million records**, but slower at 100 thousand or fewer |
+| **[System Design Cheat Sheet](https://github.com/gabrielmendes98/system-design-cheat-sheet)** | A step-by-step guide to system design, from requirements to scaling and trade-offs, with a deep dive into frontend architecture |
 
-**Architecture notes:** [System design cheat sheet](https://github.com/gabrielmendes98/system-design-cheat-sheet) · [Enterprise chat](https://github.com/gabrielmendes98/chat-architecture) · [Employee payments](https://github.com/gabrielmendes98/employee-payment-architecture)
+**Architecture notes:** [Enterprise chat](https://github.com/gabrielmendes98/chat-architecture) · [Employee payments](https://github.com/gabrielmendes98/employee-payment-architecture)
 
 ## Open source
 

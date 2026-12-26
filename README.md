@@ -20,8 +20,8 @@ I build products end to end, from the interface to the infrastructure that runs 
 | **[Clean Architecture in React](https://github.com/gabrielmendes98/clean-arch-react)** | Ports and adapters applied to the frontend, with each layer and design pattern documented |
 | **[Worker Threads Benchmark](https://github.com/gabrielmendes98/nodejs-worker-threads-benchmark)** | When multithreading pays off in Node.js: **3.6× faster at 100 million records**, but slower at 100 thousand or fewer |
 | **[System Design Cheat Sheet](https://github.com/gabrielmendes98/system-design-cheat-sheet)** | A step-by-step guide to system design, from requirements to scaling and trade-offs, with a deep dive into frontend architecture |
-
-**Architecture notes:** [Enterprise chat](https://github.com/gabrielmendes98/chat-architecture) · [Employee payments](https://github.com/gabrielmendes98/employee-payment-architecture)
+| **[Enterprise Chat Architecture](https://github.com/gabrielmendes98/chat-architecture)** | A support chat design for large companies that routes each customer to the longest-idle agent and queues them when everyone is busy |
+| **[Employee Payment Architecture](https://github.com/gabrielmendes98/employee-payment-architecture)** | A solution design for paying employees from XLSX files |
 
 ## Open source
 
